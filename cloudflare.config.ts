@@ -71,6 +71,7 @@ export default defineConfig((ctx) => {
         App: exports.worker({ cache: { enabled: true } }),
         RateLimiter: exports.durableObject({ storage: "sqlite" }),
         PostPublisher: exports.durableObject({ storage: "sqlite" }),
+        PasswordHasher: exports.durableObject({ state: "deleted" }),
       },
     },
   };
